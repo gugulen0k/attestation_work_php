@@ -13,8 +13,8 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <repository-url>
-cd <project-directory>
+git clone https://github.com/gugulen0k/attestation_work_php.git
+cd attestation_work_php
 ```
 
 2. Установите зависимости:
@@ -69,22 +69,22 @@ http://localhost:3000
 
 ### Пример вопроса с одним ответом
 ```
-Вопрос: Какой язык программирования используется в этом проекте?
+Вопрос: What is the capital of France?
 Варианты ответов:
-- Ruby
-- Python
-- JavaScript
-- PHP
+- London
+- Paris
+- Berlin
+- Madrid
 ```
 
 ### Пример вопроса с несколькими ответами
 ```
-Вопрос: Какие из перечисленных являются фреймворками Ruby?
+Вопрос: Which of the following are programming languages?
 Варианты ответов:
-- Rails
-- Sinatra
-- Django
-- Express
+- Ruby
+- Python
+- HTML
+- CSS
 ```
 
 ## 4. Структура базы данных
@@ -124,20 +124,16 @@ http://localhost:3000
 ## 5. Скриншоты работы приложения
 
 ### Главная страница
-![Главная страница](app/assets/images/screenshots/main.png)
-*Страница с формой для начала теста*
-
-### Страница теста
-![Страница теста](app/assets/images/screenshots/test.png)
-*Страница с вопросами теста*
+![image](https://github.com/user-attachments/assets/cee0f5d5-7ad8-4a56-85c2-1e978eecf666)
 
 ### Результаты теста
-![Результаты](app/assets/images/screenshots/results.png)
-*Страница с результатами теста*
+![image](https://github.com/user-attachments/assets/9718285d-b2ad-4f8c-9b2f-74dd123df828)
+
+### Форма авторизации
+![image](https://github.com/user-attachments/assets/a267a444-9ab7-46d9-ab7c-8743c1e47011)
 
 ### Административная панель
-![Админ панель](app/assets/images/screenshots/admin.png)
-*Страница административной панели*
+![image](https://github.com/user-attachments/assets/47040c35-cdd6-401a-a62e-73e2389c39f3)
 
 ## Технологии
 
